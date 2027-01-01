@@ -101,7 +101,7 @@ jobs:
           git archive HEAD Assets Packages ProjectSettings | tar -x -C build/UnityProject
 
       - name: Build Unity player
-        uses: game-ci/unity-builder@1d4ee0697f193f54668e98961d79907911f4b4f2 # v4.8.1
+        uses: game-ci/unity-builder@0f5bb589bc44895b88a5ce023182e4271420cf54 # v6.0.1
         env:
           UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
           UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
